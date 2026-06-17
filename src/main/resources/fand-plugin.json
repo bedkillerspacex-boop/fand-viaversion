@@ -1,0 +1,7 @@
+{
+  "id": "fand-viaversion",
+  "version": "0.1.0",
+  "mainClass": "io.fand.viaversion.FandViaVersionPlugin",
+  "authors": ["Fand"],
+  "depends": []
+}
