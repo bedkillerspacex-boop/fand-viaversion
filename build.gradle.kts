@@ -16,8 +16,12 @@ val bundledRuntime by configurations.creating {
     isCanBeResolved = true
 }
 
+val fandApiJar = providers.environmentVariable("FAND_API_JAR")
+    .map { file(it) }
+    .orElse(layout.projectDirectory.file("libs/fand-api.jar").asFile)
+
 dependencies {
-    compileOnly(files("../Fand/fand-api/build/libs/fand-api-0.1.0-SNAPSHOT.jar"))
+    compileOnly(files(fandApiJar))
     compileOnly("com.google.code.gson:gson:2.11.0")
     compileOnly("net.kyori:adventure-api:4.17.0")
     compileOnly("net.kyori:adventure-text-serializer-gson:4.17.0")

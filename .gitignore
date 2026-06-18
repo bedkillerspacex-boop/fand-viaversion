@@ -1,0 +1,5 @@
+.gradle/
+build/
+libs/fand-api.jar
+*.log
+*.tmp
